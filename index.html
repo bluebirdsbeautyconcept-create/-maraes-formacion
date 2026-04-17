@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de formación Maraes by Kaaral — Videos paso a paso de todas las líneas de tratamiento capilar profesional.">
+    <title>Maraes by Kaaral — Catálogo de Formación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* ============================
+           DESIGN TOKENS
+           ============================ */
+        :root {
+            --color-bg: #0a0a0a;
+            --color-bg-elevated: #141414;
+            --color-bg-card: #1a1a1a;
+            --color-bg-card-hover: #222222;
+            --color-gold: #c9a84c;
+            --color-gold-light: #e0c878;
+            --color-gold-dark: #a07d2e;
+            --color-text: #f0ece2;
+            --color-text-muted: #9a9590;
+            --color-text-dim: #6b6560;
+            --color-accent-care: #4a9e8e;
+            --color-accent-color: #9e4a7a;
+            --color-accent-deco: #6a7ae0;
+            --color-overlay: rgba(0, 0, 0, 0.65);
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body: 'Inter', -apple-system, sans-serif;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --shadow-card: 0 4px 24px rgba(0,0,0,0.4);
+            --shadow-hover: 0 8px 40px rgba(201, 168, 76, 0.15);
+            --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* ============================
+           RESET & BASE
+           ============================ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ============================
+           HERO SECTION
+           ============================ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at 30% 20%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.05) 0%, transparent 50%),
+                linear-gradient(180deg, var(--color-bg) 0%, #0d0b08 100%);
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border: 1px solid var(--color-gold-dark);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--color-gold);
+            margin-bottom: 2rem;
+            animation: fadeInDown 1s ease;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--color-text);
+            margin-bottom: 0.5rem;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-title span {
+            background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold), var(--color-gold-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .hero-description {
+            font-size: 1rem;
+            color: var(--color-text-dim);
+            max-width: 500px;
+            margin: 0 auto 2.5rem;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--color-gold-dark), var(--color-gold));
+            color: var(--color-bg);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            transition: var(--transition);
+            animation: fadeInUp 1s ease 0.8s both;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(201, 168, 76, 0.3);
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+            animation: bounce 2s ease infinite;
+        }
+
+        .hero-scroll svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--color-gold-dark);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        /* ============================
+           NAVIGATION
+           ============================ */
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(10, 10, 10, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+            padding: 0.75rem 2rem;
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            padding: 0.5rem 1.25rem;
+            color: var(--color-text-muted);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--color-gold);
+            background: rgba(201, 168, 76, 0.08);
+        }
+
+        /* ============================
+           SECTIONS
+           ============================ */
+        .section {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .section-label--care {
+            background: rgba(74, 158, 142, 0.12);
+            color: var(--color-accent-care);
+            border: 1px solid rgba(74, 158, 142, 0.2);
+        }
+
+        .section-label--color {
+            background: rgba(158, 74, 122, 0.12);
+            color: var(--color-accent-color);
+            border: 1px solid rgba(158, 74, 122, 0.2);
+        }
+
+        .section-label--deco {
+            background: rgba(106, 122, 224, 0.12);
+            color: var(--color-accent-deco);
+            border: 1px solid rgba(106, 122, 224, 0.2);
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-description {
+            font-size: 1rem;
+            color: var(--color-text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+            margin: 5rem auto;
+        }
+
+        /* ============================
+           VIDEO CARDS GRID
+           ============================ */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: var(--color-bg-card);
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card:hover .card-image img {
+            transform: scale(1.05);
+        }
+
+        .card:hover .card-play {
+            transform: translate(-50%, -50%) scale(1.1);
+            opacity: 1;
+        }
+
+        .card:hover .card-overlay {
+            opacity: 1;
+        }
+
+        .card-image {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                180deg,
+                transparent 0%,
+                rgba(0,0,0,0.2) 50%,
+                rgba(0,0,0,0.7) 100%
+            );
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+
+        .card-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            width: 64px;
+            height: 64px;
+            background: rgba(201, 168, 76, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.8;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(201, 168, 76, 0.3);
+        }
+
+        .card-play svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--color-bg);
+            margin-left: 3px;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-category {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-category--care { color: var(--color-accent-care); }
+        .card-category--color { color: var(--color-accent-color); }
+        .card-category--deco { color: var(--color-accent-deco); }
+        .card-category--intro { color: var(--color-gold); }
+
+        .card-title {
+            font-family: var(--font-display);
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .card-description {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            line-height: 1.5;
+        }
+
+        .card-footer {
+            padding: 0 1.5rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card-tag {
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            background: rgba(255,255,255,0.05);
+            color: var(--color-text-dim);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        /* ============================
+           INTRO CARD (FEATURED)
+           ============================ */
+        .featured-card {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            border: 1px solid rgba(201, 168, 76, 0.15);
+        }
+
+        .featured-card .card-image {
+            aspect-ratio: auto;
+            min-height: 300px;
+        }
+
+        .featured-card .card-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2.5rem;
+        }
+
+        .featured-card .card-title {
+            font-size: 1.8rem;
+        }
+
+        .featured-card .card-description {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .featured-card .card-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-gold);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .featured-card .card-cta svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--color-gold);
+            fill: none;
+            stroke-width: 2;
+            transition: var(--transition);
+        }
+
+        .featured-card:hover .card-cta svg {
+            transform: translateX(4px);
+        }
+
+        /* ============================
+           VIDEO MODAL
+           ============================ */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.92);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-container {
+            position: relative;
+            width: 100%;
+            max-width: 960px;
+            transform: scale(0.9) translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .modal-overlay.active .modal-container {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 */
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: #000;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(201,168,76,0.15);
+        }
+
+        .modal-video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .modal-title {
+            text-align: center;
+            margin-top: 1.25rem;
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            color: var(--color-text);
+            opacity: 0.9;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -48px;
+            right: 0;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--color-text-muted);
+            font-size: 1.2rem;
+        }
+
+        .modal-close:hover {
+            background: rgba(201, 168, 76, 0.2);
+            border-color: var(--color-gold-dark);
+            color: var(--color-gold);
+        }
+
+        /* ============================
+           FOOTER
+           ============================ */
+        .footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            margin-top: 2rem;
+        }
+
+        .footer-brand {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            color: var(--color-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-text {
+            font-size: 0.8rem;
+            color: var(--color-text-dim);
+        }
+
+        .footer-text a {
+            color: var(--color-gold-dark);
+            text-decoration: none;
+        }
+
+        .footer-text a:hover {
+            color: var(--color-gold);
+        }
+
+        /* ============================
+           ANIMATIONS
+           ============================ */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(8px); }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============================
+           RESPONSIVE
+           ============================ */
+        @media (max-width: 768px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-card {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-card .card-image {
+                min-height: 200px;
+            }
+
+            .nav-inner {
+                gap: 0.25rem;
+            }
+
+            .nav-link {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.7rem;
+            }
+
+            .section {
+                padding: 3rem 1.25rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========================
+         HERO
+         ======================== -->
+    <section class="hero" id="top">
+        <div class="hero-content">
+            <div class="hero-badge">100% Vegan · Professional Hair Care</div>
+            <h1 class="hero-title"><span>Maraes</span></h1>
+            <p class="hero-subtitle">by Kaaral</p>
+            <p class="hero-description">Catálogo interactivo de formación. Descubre cada línea de tratamiento capilar profesional a través de nuestros videos paso a paso.</p>
+            <a href="#intro" class="hero-cta">
+                Explorar Videos
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9l6 6 6-6"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll">
+            <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+    </section>
+
+    <!-- ========================
+         NAVIGATION
+         ======================== -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="#intro" class="nav-link">Intro</a>
+            <a href="#care" class="nav-link">Care</a>
+            <a href="#color" class="nav-link">Color</a>
+            <a href="#deco" class="nav-link">Deco</a>
+        </div>
+    </nav>
+
+    <!-- ========================
+         INTRO SECTION
+         ======================== -->
+    <section class="section" id="intro">
+        <div class="section-header reveal">
+            <div class="section-label section-label--care">Introducción</div>
+            <h2 class="section-title">Descubre Maraes</h2>
+            <p class="section-description">El primer paso para conocer la filosofía y tecnología detrás de cada línea de tratamiento.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- FEATURED: MARAES INTRO -->
+            <div data-video="l2Ax_7gZtaU" data-title="Maraes — Introducción General" class="card featured-card reveal" id="card-maraes-intro">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/l2Ax_7gZtaU/maxresdefault.jpg" alt="Maraes Intro - Introducción a la marca" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--intro">Presentación</div>
+                    <h3 class="card-title">Maraes — Introducción General</h3>
+                    <p class="card-description">Conoce la esencia de Maraes: una línea 100% vegana con aceite de Monoï de Tahiti, diseñada para devolver la vida y el brillo al cabello con ingredientes de alta performance.</p>
+                    <div class="card-cta">
+                        Ver video
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ========================
+         CARE SECTION
+         ======================== -->
+    <section class="section" id="care">
+        <div class="section-header reveal">
+            <div class="section-label section-label--care">Líneas de Cuidado</div>
+            <h2 class="section-title">Care Collection</h2>
+            <p class="section-description">Tratamientos específicos para cada tipo de cabello. Protocolos paso a paso para resultados profesionales.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- LAMINO CARE -->
+            <div data-video="xuLIiNFMGxM" data-title="Lamino Care" class="card reveal" id="card-lamino-care">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/xuLIiNFMGxM/maxresdefault.jpg" alt="Lamino Care - Paso a paso" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--care">Care</div>
+                    <h3 class="card-title">Lamino Care</h3>
+                    <p class="card-description">Tratamiento de laminación capilar para cabello deshidratado, sensibilizado y sin vida. Sella la cutícula aportando brillo espejo.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Hidratación</span>
+                </div>
+            </div>
+
+            <!-- LISS CARE -->
+            <div data-video="_dgugiiKmm0" data-title="Liss Care" class="card reveal" id="card-liss-care">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/_dgugiiKmm0/maxresdefault.jpg" alt="Liss Care - Paso a paso" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--care">Care</div>
+                    <h3 class="card-title">Liss Care</h3>
+                    <p class="card-description">Control del frizz y alisado natural. Formulado para cabello liso o rebelde, aportando suavidad y protección duradera.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Anti-frizz</span>
+                </div>
+            </div>
+
+            <!-- CURLY CARE -->
+            <div data-video="iaS5LGuzKvI" data-title="Curly Care" class="card reveal" id="card-curly-care">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/iaS5LGuzKvI/maxresdefault.jpg" alt="Curly Care - Paso a paso" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--care">Care</div>
+                    <h3 class="card-title">Curly Care</h3>
+                    <p class="card-description">Definición y volumen para rizos. Reactiva los rizos naturales aportando estructura, nutrición e hidratación profunda.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Rizos</span>
+                </div>
+            </div>
+
+            <!-- RENEW CARE -->
+            <div data-video="whMT50LJu04" data-title="Renew Care" class="card reveal" id="card-renew-care">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/whMT50LJu04/maxresdefault.jpg" alt="Renew Care - Paso a paso" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--care">Care</div>
+                    <h3 class="card-title">Renew Care</h3>
+                    <p class="card-description">Reparación y revitalización para cabello dañado, estresado y apagado. Fortalece desde la fibra interna devolviendo vitalidad.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Reparación</span>
+                </div>
+            </div>
+
+            <!-- COLOR CARE -->
+            <div data-video="jxO0LrWX-sI" data-title="Color Care" class="card reveal" id="card-color-care">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/jxO0LrWX-sI/maxresdefault.jpg" alt="Color Care - Paso a paso" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--care">Care</div>
+                    <h3 class="card-title">Color Care</h3>
+                    <p class="card-description">Protección y prolongación del color. Mantiene la viveza y el brillo del cabello teñido con ingredientes nutritivos.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Color</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ========================
+         COLOR SECTION
+         ======================== -->
+    <section class="section" id="color">
+        <div class="section-header reveal">
+            <div class="section-label section-label--color">Coloración</div>
+            <h2 class="section-title">Color Collection</h2>
+            <p class="section-description">Coloración profesional libre de PPD. Máxima cobertura con el cuidado que el cabello merece.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- TINTE SIN PPD -->
+            <div data-video="BlSG7kk0Yds" data-title="Tinte sin PPD" class="card featured-card reveal" id="card-tinte-ppd">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/BlSG7kk0Yds/maxresdefault.jpg" alt="Maraes Tinte sin PPD" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--color">Coloración</div>
+                    <h3 class="card-title">Tinte sin PPD</h3>
+                    <p class="card-description">Coloración profesional de Maraes libre de PPD. Un diferencial competitivo que cuida el cabello y el cuero cabelludo del cliente mientras ofrece resultados de color extraordinarios.</p>
+                    <div class="card-cta">
+                        Ver video
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ========================
+         DECO SECTION
+         ======================== -->
+    <section class="section" id="deco">
+        <div class="section-header reveal">
+            <div class="section-label section-label--deco">Decoloración</div>
+            <h2 class="section-title">Deco Collection</h2>
+            <p class="section-description">Sistema completo de decoloración profesional. Desde la introducción hasta técnicas avanzadas paso a paso.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- DECO INTRO -->
+            <div data-video="BB6_qApwwVE" data-title="Deco — Introducción" class="card reveal" id="card-deco-intro">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/BB6_qApwwVE/maxresdefault.jpg" alt="Deco Intro" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--deco">Deco</div>
+                    <h3 class="card-title">Deco — Introducción</h3>
+                    <p class="card-description">Presentación de la línea Deco de Maraes. Filosofía, componentes y beneficios del sistema de decoloración.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Introducción</span>
+                </div>
+            </div>
+
+            <!-- DECO GENERAL -->
+            <div data-video="RIxfi39o_FI" data-title="Deco — Visión General" class="card reveal" id="card-deco-general">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/RIxfi39o_FI/maxresdefault.jpg" alt="Deco General" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--deco">Deco</div>
+                    <h3 class="card-title">Deco — Visión General</h3>
+                    <p class="card-description">Visión completa del sistema de decoloración Maraes. Gama de productos, usos recomendados y resultados esperados.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Overview</span>
+                </div>
+            </div>
+
+            <!-- DECO 1 -->
+            <div data-video="P01jFp1zJI0" data-title="Deco — Parte 1" class="card reveal" id="card-deco-1">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/P01jFp1zJI0/maxresdefault.jpg" alt="Deco Paso a Paso 1" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--deco">Deco</div>
+                    <h3 class="card-title">Deco — Parte 1</h3>
+                    <p class="card-description">Primera parte del protocolo de decoloración. Preparación, mezcla y aplicación inicial.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Parte 1</span>
+                </div>
+            </div>
+
+            <!-- DECO 2 -->
+            <div data-video="sX8CN8yq6M0" data-title="Deco — Parte 2" class="card reveal" id="card-deco-2">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/sX8CN8yq6M0/maxresdefault.jpg" alt="Deco Paso a Paso 2" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--deco">Deco</div>
+                    <h3 class="card-title">Deco — Parte 2</h3>
+                    <p class="card-description">Segunda parte del protocolo. Tiempos de exposición, control del proceso y técnicas de seguimiento.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Parte 2</span>
+                </div>
+            </div>
+
+            <!-- DECO 3 -->
+            <div data-video="_n9updevEec" data-title="Deco — Parte 3" class="card reveal" id="card-deco-3">
+                <div class="card-image">
+                    <img src="https://img.youtube.com/vi/_n9updevEec/maxresdefault.jpg" alt="Deco Paso a Paso 3" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-play">
+                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-category card-category--deco">Deco</div>
+                    <h3 class="card-title">Deco — Parte 3</h3>
+                    <p class="card-description">Tercera parte del protocolo. Aclarado, post-tratamiento y cuidados finales para un resultado perfecto.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="card-tag">Paso a paso</span>
+                    <span class="card-tag">Parte 3</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         VIDEO MODAL
+         ======================== -->
+    <div class="modal-overlay" id="videoModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar video">✕</button>
+            <div class="modal-video-wrapper">
+                <iframe id="videoFrame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <p class="modal-title" id="modalTitle"></p>
+        </div>
+    </div>
+
+    <!-- ========================
+         FOOTER
+         ======================== -->
+    <footer class="footer">
+        <div class="footer-brand">Maraes by Kaaral</div>
+        <p class="footer-text">
+            Catálogo de formación · Distribuido por <a href="#">Sinyavoka SL</a>
+        </p>
+        <p class="footer-text" style="margin-top: 0.5rem; font-size: 0.7rem;">
+            © 2026 — Todos los videos son propiedad de Kaaral
+        </p>
+    </footer>
+
+    <!-- ========================
+         SCRIPTS
+         ======================== -->
+    <script>
+        // ---- VIDEO MODAL ----
+        const modal = document.getElementById('videoModal');
+        const videoFrame = document.getElementById('videoFrame');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalClose = document.getElementById('modalClose');
+
+        function openVideo(videoId, title) {
+            videoFrame.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
+            modalTitle.textContent = title;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideo() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+            // Small delay to let animation finish before removing iframe src
+            setTimeout(() => {
+                videoFrame.src = '';
+            }, 400);
+        }
+
+        // Click on any card with data-video
+        document.querySelectorAll('.card[data-video]').forEach(card => {
+            card.addEventListener('click', (e) => {
+                e.preventDefault();
+                const videoId = card.getAttribute('data-video');
+                const title = card.getAttribute('data-title');
+                openVideo(videoId, title);
+            });
+        });
+
+        // Close modal
+        modalClose.addEventListener('click', closeVideo);
+
+        // Close on overlay click (outside video)
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeVideo();
+            }
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeVideo();
+            }
+        });
+
+        // ---- SCROLL REVEAL ----
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ---- ACTIVE NAV ----
+        const sections = document.querySelectorAll('.section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 200;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // ---- HERO PARALLAX ----
+        window.addEventListener('scroll', () => {
+            const hero = document.querySelector('.hero-content');
+            if (hero) {
+                const scrolled = window.scrollY;
+                hero.style.transform = `translateY(${scrolled * 0.3}px)`;
+                hero.style.opacity = 1 - (scrolled / 600);
+            }
+        });
+    </script>
+</body>
+</html>
